@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VitaMind</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- ICONS -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <a href="#inicio" class="logo">
+            Vita<span>Mind</span>
+        </a>
+
+        <nav>
+
+            <a href="../index.html">
+                Início
+            </a>
+
+            <a href="sobre.html">
+                Sobre
+            </a>
+
+            <a href="quiz.html">
+                Quiz
+            </a>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="contato.html">
+                Contato
+            </a>
+
+            <a href="login.html">
+                Login
+            </a>
+
+            </div>
+
+        </nav>
+
+        <button id="toggleTheme">
+            🌙
+        </button>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-text">
+
+            <h1>
+                Sua mente também precisa de cuidado.
+            </h1>
+
+            <p>
+
+                O VitaMind é uma plataforma criada para ajudar estudantes
+                a melhorarem sua produtividade, foco e saúde mental
+                durante a rotina acadêmica.
+
+            </p>
+
+            <a href="#beneficios" class="btn-primary">
+                Explorar Plataforma
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png"
+            alt="Saúde Mental">
+
+        </div>
+
+    </section>
+
+    <!-- ODS -->
+
+    <section class="ods" id="ods">
+
+        <div class="ods-container">
+
+            <div class="ods-left">
+
+                <h2>
+                    ODS 3 — Saúde e Bem-Estar
+                </h2>
+
+                <p>
+
+                    O VitaMind está alinhado com o Objetivo de Desenvolvimento Sustentável
+                    número 3 da ONU, que busca promover saúde, qualidade de vida
+                    e bem-estar para todas as pessoas.
+
+                </p>
+
+                <p>
+
+                    O projeto foi pensado especialmente para estudantes que enfrentam
+                    ansiedade, pressão acadêmica e dificuldades de organização
+                    durante os estudos.
+
+                </p>
+
+            </div>
+
+            <div class="ods-right">
+
+                <div class="ods-card">
+
+                    <i class="fa-solid fa-heart-pulse"></i>
+
+                    <h3>
+                        Bem-Estar
+                    </h3>
+
+                    <p>
+                        Incentivo à saúde mental estudantil.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HUMOR DO DIA -->
+
+    <section class="mood-section">
+
+        <div class="mood-container">
+
+            <h2>
+                Como você está hoje?
+            </h2>
+
+            <p>
+                Selecione seu humor atual.
+            </p>
+
+            <div class="mood-buttons">
+
+                <button onclick="showMood('feliz')">
+                    😊 Feliz
+                </button>
+
+                <button onclick="showMood('neutro')">
+                    😐 Neutro
+                </button>
+
+                <button onclick="showMood('cansado')">
+                    😴 Cansado
+                </button>
+
+                <button onclick="showMood('ansioso')">
+                    😰 Ansioso
+                </button>
+
+            </div>
+
+            <div id="moodResult">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FRASES MOTIVACIONAIS -->
+
+    <section class="quote-section">
+
+        <div class="quote-container">
+
+            <h2>
+                Frase Motivacional
+            </h2>
+
+            <div id="quoteBox">
+
+                “Todo progresso começa quando você decide tentar.”
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ODS 3 -->
+
+<section class="ods-section">
+
+    <div class="ods-title">
+
+        <h2>
+            ODS 3 — Saúde e Bem-Estar
+        </h2>
+
+        <p>
+            A ODS 3 faz parte dos Objetivos de Desenvolvimento Sustentável da ONU.
+        </p>
+
+    </div>
+
+    <!-- CARDS -->
+
+    <div class="ods-cards">
+
+        <div class="ods-card">
+
+            <h3>
+                🌍 Qualidade de Vida
+            </h3>
+
+            <p>
+                Promover hábitos saudáveis melhora a vida acadêmica
+                e emocional dos estudantes.
+            </p>
+
+        </div>
+
+        <div class="ods-card">
+
+            <h3>
+                🧠 Saúde Mental
+            </h3>
+
+            <p>
+                O VitaMind busca conscientizar sobre ansiedade,
+                estresse e equilíbrio emocional.
+            </p>
+
+        </div>
+
+        <div class="ods-card">
+
+            <h3>
+                📚 Educação Saudável
+            </h3>
+
+            <p>
+                Uma rotina equilibrada melhora o desempenho
+                e reduz a sobrecarga mental.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- BENEFÍCIOS -->
+
+    <section class="benefits" id="beneficios">
+
+        <h2>
+            Benefícios do VitaMind
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h3>
+                    Saúde Mental
+                </h3>
+
+                <p>
+
+                    Dicas para reduzir ansiedade e melhorar o bem-estar.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>
+                    Organização
+                </h3>
+
+                <p>
+
+                    Técnicas para organizar melhor sua rotina de estudos.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>
+                    Foco
+                </h3>
+
+                <p>
+
+                    Aprenda estratégias para manter concentração nos estudos.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3>
+                    Produtividade
+                </h3>
+
+                <p>
+
+                    Ferramentas para melhorar seu desempenho acadêmico.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- POMODORO -->
+
+    <section class="pomodoro" id="pomodoro">
+
+        <h2>
+            Timer Pomodoro
+        </h2>
+
+        <p>
+            Técnica de foco para melhorar seus estudos.
+        </p>
+
+        <div class="timer">
+
+            <span id="minutes">
+                25
+            </span>
+
+            :
+
+            <span id="seconds">
+                00
+            </span>
+
+        </div>
+
+        <div class="timer-buttons">
+
+            <button onclick="startTimer()">
+                Iniciar
+            </button>
+
+            <button onclick="pauseTimer()">
+                Pausar
+            </button>
+
+            <button onclick="resetTimer()">
+                Resetar
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PLAYLIST -->
+
+    <section class="music-section">
+
+        <div class="music-container">
+
+            <h2>
+                Playlist para Estudo
+            </h2>
+
+            <p>
+                Música relaxante para foco e produtividade.
+            </p>
+
+            <!-- PLAYER -->
+
+            <div class="music-player">
+
+                <iframe
+                width="100%"
+                height="400"
+                src="https://www.youtube.com/embed/jfKfPfyJRdk"
+                title="LoFi"
+                frameborder="0"
+                allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <!-- BUTTONS -->
+
+            <div class="music-buttons">
+
+                <a
+                href="https://open.spotify.com/"
+                target="_blank"
+                class="music-btn">
+
+                    Spotify
+
+                </a>
+
+                <a
+                href="https://youtube.com/"
+                target="_blank"
+                class="music-btn">
+
+                    YouTube
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DESAFIO DO DIA -->
+
+    <section class="challenge-section">
+
+        <div class="challenge-container">
+
+            <h2>
+                Desafio do Dia
+            </h2>
+
+            <p>
+                Complete pequenas tarefas para melhorar seu bem-estar.
+            </p>
+
+            <!-- LISTA -->
+
+            <div class="challenge-list">
+
+                <label>
+
+                    <input type="checkbox" class="challenge">
+
+                    Beber pelo menos 2L de água
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" class="challenge">
+
+                    Estudar por 30 minutos
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" class="challenge">
+
+                    Fazer uma pausa de 15 minutos
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" class="challenge">
+
+                    Dormir antes da meia-noite
+
+                </label>
+
+            </div>
+
+            <!-- PROGRESSO -->
+
+            <div class="challenge-progress">
+
+                <div id="challengeFill">
+
+                    0%
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STREAK -->
+
+    <section class="streak-section">
+
+        <div class="streak-container">
+
+            <h2>
+                Sua Sequência
+            </h2>
+
+            <div class="streak-fire">
+
+                🔥
+
+            </div>
+
+            <h1 id="streakCount">
+
+                0 dias
+
+            </h1>
+
+            <p>
+                Continue cuidando da sua saúde mental diariamente.
+            </p>
+
+            <button id="streakBtn">
+
+                Completei Hoje
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO -->
+
+    <section class="video-section">
+
+        <h2>
+            Saúde Mental nos Estudos
+        </h2>
+
+        <div class="video-container">
+
+            <iframe
+            width="100%"
+            height="500"
+            src="https://www.youtube.com/embed/hnpQrMqDoqE"
+            title="YouTube video player"
+            frameborder="0"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section class="contact" id="contato">
+
+        <div class="contact-box">
+
+            <h2>
+                Entre em Contato
+            </h2>
+
+            <p>
+                Envie sugestões, opiniões ou feedbacks sobre o VitaMind.
+            </p>
+
+            <a href="contato.html" class="btn-primary">
+                Abrir Contato
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 VitaMind — Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>
